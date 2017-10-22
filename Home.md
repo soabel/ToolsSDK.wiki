@@ -7,7 +7,7 @@ El código se encuentra en el siguiente repositorio Github:
 Las pruebas las he estado realizando con Postman y el Token generado se puede comprobar en [https://jwt.io/](https://jwt.io/)
 
 El paquete lo he publicado en un servidor Nuget que desplegué en Azure.
-[http://hundrednugetserver.azurewebsites.net/] (http://hundrednugetserver.azurewebsites.net/)
+[http://hundrednugetserver.azurewebsites.net/](http://hundrednugetserver.azurewebsites.net/)
 
 Este artículo me sirvió de referencia:
 [https://stormpath.com/blog/token-authentication-asp-net-core](https://stormpath.com/blog/token-authentication-asp-net-core)
